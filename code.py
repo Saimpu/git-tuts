@@ -1,1 +1,1 @@
-print("karthik is good in python")
+print("karthik is good in JAVA")
